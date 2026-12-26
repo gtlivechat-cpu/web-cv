@@ -1572,8 +1572,8 @@ body[data-catalog] .quick-contact-panel .icon-button{display:grid;place-items:ce
 .dirac-payment-account dd.dirac-payment-number{font:800 clamp(1rem,2vw,1.2rem)/1.5 var(--font-body,system-ui,sans-serif);letter-spacing:.025em;font-variant-numeric:tabular-nums;user-select:text}
 .dirac-payment-company{border-top:1px solid var(--line,#d8e1e7);margin-top:1rem;padding-top:1rem}
 .dirac-payment-company p{margin-bottom:0;font-size:.82rem}
-.dirac-payment-reward{border-color:#d1b77d!important;background:linear-gradient(140deg,#fffcf4,#f6efdf)!important}
-.dirac-payment-reward .button{font-size:.8rem;margin-top:.5rem;min-height:44px;white-space:normal;text-align:center}
+.dirac-payment-report{border-color:#d1b77d!important;background:linear-gradient(140deg,#fffcf4,#f6efdf)!important}
+.dirac-payment-report .button{font-size:.8rem;margin-top:.5rem;min-height:44px;white-space:normal;text-align:center}
 .dirac-payment-employees{border:1px solid var(--line,#d8e1e7);border-radius:.85rem;margin-top:1rem;padding:1rem 1.2rem;background:var(--white,#fff)}
 .dirac-payment-employees summary{cursor:pointer;font-size:.88rem;font-weight:750;line-height:1.6}
 .dirac-payment-employees summary:focus-visible,.dirac-payment-notice a:focus-visible{outline:3px solid #b99a62;outline-offset:4px}
@@ -1582,14 +1582,14 @@ html[data-dirac-theme="dark"] .dirac-payment-grid>article,html[data-dirac-theme=
 html[data-dirac-theme="dark"] .dirac-payment-notice{color:#eef3f7;border-color:#365064}
 html[data-dirac-theme="dark"] .dirac-payment-notice h2,html[data-dirac-theme="dark"] .dirac-payment-notice h3,html[data-dirac-theme="dark"] .dirac-payment-bank{color:#edf3f7}
 html[data-dirac-theme="dark"] .dirac-payment-heading p,html[data-dirac-theme="dark"] .dirac-payment-notice dt{color:#bdcbd6}
-html[data-dirac-theme="dark"] .dirac-payment-reward{background:linear-gradient(140deg,#263342,#182f40)!important;border-color:#927d52!important}
+html[data-dirac-theme="dark"] .dirac-payment-report{background:linear-gradient(140deg,#263342,#182f40)!important;border-color:#927d52!important}
 
 .dirac-payment-notice{width:100%;max-width:72rem;margin-inline:auto;overflow-wrap:anywhere;min-width:0}
 .dirac-payment-notice :where(p,dt,dd,a,small,summary){color:inherit}
 .dirac-payment-notice .dirac-payment-grid{align-items:start}
-.dirac-payment-notice :is(.dirac-payment-account,.dirac-payment-reward,.dirac-payment-employees){box-sizing:border-box;max-width:100%}
-.dirac-payment-notice :is(.dirac-payment-account,.dirac-payment-reward,.dirac-payment-employees) p{display:block;margin-block:0 .8rem}
-.dirac-payment-notice .dirac-payment-reward .button{display:inline-flex;justify-content:center;align-items:center;padding:.75rem 1rem;background:#0a3156;color:#fff;font-weight:700;text-decoration:none;border-radius:2rem}
+.dirac-payment-notice :is(.dirac-payment-account,.dirac-payment-report,.dirac-payment-employees){box-sizing:border-box;max-width:100%}
+.dirac-payment-notice :is(.dirac-payment-account,.dirac-payment-report,.dirac-payment-employees) p{display:block;margin-block:0 .8rem}
+.dirac-payment-notice .dirac-payment-report .button{display:inline-flex;justify-content:center;align-items:center;padding:.75rem 1rem;background:#0a3156;color:#fff;font-weight:700;text-decoration:none;border-radius:2rem}
 .dirac-payment-notice summary{display:list-item}
 @media(max-width:760px){.dirac-payment-grid{grid-template-columns:minmax(0,1fr)}.dirac-payment-heading{gap:.6rem}.dirac-payment-mark{width:1.9rem;height:1.9rem}.dirac-payment-grid>article{padding:1rem}}
 

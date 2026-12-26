@@ -2717,7 +2717,7 @@ function openPanel(){
    if(identified)return show(identified,false);
    if(candidate)return show(candidate,false);
   }
-  const useful=t=>!/(?:\d[ -]*){8}|@|gma[i1l]|gm[an]i|dincorp|companydirac|mut?lti[au]|multi\s+usaha|ilustrasi kemasan/i.test(t.q),usable=lines.filter(useful);
+  const useful=t=>!/(?:\d[ -]*){8}|@|gma[i1l]|gm[an]i|din(?:corp)|companydirac|mut?lti[au]|multi\s+usaha|ilustrasi kemasan/i.test(t.q),usable=lines.filter(useful);
   const seen=observations(usable);
   const readable=seen.filter(t=>t.score>.88&&t.q.length<=80);
   const raw=[...new Set(readable.map(t=>t.q))].slice(0,2);
