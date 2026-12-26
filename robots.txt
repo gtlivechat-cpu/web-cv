@@ -1,0 +1,7 @@
+---
+layout: null
+---
+{%- assign o = site.github.url -%}{%- if site.url and site.url != empty -%}{%- assign o = site.url | append: site.baseurl -%}{%- endif -%}{%- assign o = o | replace_first: 'http://', 'https://' -%}User-agent: *
+Allow: /
+
+Sitemap: {{o}}/sitemap.xml
