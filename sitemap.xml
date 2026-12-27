@@ -185,4 +185,18 @@ layout: null
   <sitemap><loc>{{o}}/sitemap-manik-34.xml</loc></sitemap>
   <sitemap><loc>{{o}}/sitemap-manik-35.xml</loc></sitemap>
   <sitemap><loc>{{o}}/sitemap-manik-36.xml</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-01.xml</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-02.xml</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-03.xml</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-04.xml</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-05.xml</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-06.xml</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-07.xml</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-08.xml</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-09.xml</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-10.xml</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-11.xml</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-12.xml</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-13.xml</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-14.xml</loc></sitemap>
 </sitemapindex>

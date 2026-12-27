@@ -1,0 +1,6 @@
+[submodule "wawasan"]
+	path = wawasan
+	url = ../khususuntukwawasanwebcv.git
+[submodule "referensi"]
+	path = referensi
+	url = ../wawasanwebcv-2.git
