@@ -199,4 +199,5 @@ layout: null
   <sitemap><loc>{{o}}/sitemap-wawasan-12.xml</loc></sitemap>
   <sitemap><loc>{{o}}/sitemap-wawasan-13.xml</loc></sitemap>
   <sitemap><loc>{{o}}/sitemap-wawasan-14.xml</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-15.xml</loc></sitemap>
 </sitemapindex>
