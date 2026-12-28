@@ -50,3 +50,11 @@ layout: null
 {{o}}/pengetahuan.html?edisi=94251
 {{o}}/pengetahuan.html?edisi=94751
 {{o}}/pengetahuan.html?edisi=95001
+{{o}}/pengetahuan.html?edisi=95501
+{{o}}/pengetahuan.html?edisi=96001
+{{o}}/pengetahuan.html?edisi=96501
+{{o}}/pengetahuan.html?edisi=97001
+{{o}}/pengetahuan.html?edisi=97201
+{{o}}/pengetahuan.html?edisi=97401
+{{o}}/pengetahuan.html?edisi=97501
+{{o}}/pengetahuan.html?edisi=98001

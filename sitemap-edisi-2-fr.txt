@@ -50,3 +50,11 @@ layout: null
 {{o}}/pengetahuan.html?edisi=94251&lang=fr
 {{o}}/pengetahuan.html?edisi=94751&lang=fr
 {{o}}/pengetahuan.html?edisi=95001&lang=fr
+{{o}}/pengetahuan.html?edisi=95501&lang=fr
+{{o}}/pengetahuan.html?edisi=96001&lang=fr
+{{o}}/pengetahuan.html?edisi=96501&lang=fr
+{{o}}/pengetahuan.html?edisi=97001&lang=fr
+{{o}}/pengetahuan.html?edisi=97201&lang=fr
+{{o}}/pengetahuan.html?edisi=97401&lang=fr
+{{o}}/pengetahuan.html?edisi=97501&lang=fr
+{{o}}/pengetahuan.html?edisi=98001&lang=fr
