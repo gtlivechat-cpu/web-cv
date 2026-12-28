@@ -36,3 +36,10 @@ layout: null
 {{o}}/pengetahuan.html?edisi=88001&lang=ms
 {{o}}/pengetahuan.html?edisi=88501&lang=ms
 {{o}}/pengetahuan.html?edisi=89001&lang=ms
+{{o}}/pengetahuan.html?edisi=89501&lang=ms
+{{o}}/pengetahuan.html?edisi=90001&lang=ms
+{{o}}/pengetahuan.html?edisi=90501&lang=ms
+{{o}}/pengetahuan.html?edisi=91001&lang=ms
+{{o}}/pengetahuan.html?edisi=91251&lang=ms
+{{o}}/pengetahuan.html?edisi=91501&lang=ms
+{{o}}/pengetahuan.html?edisi=92001&lang=ms
