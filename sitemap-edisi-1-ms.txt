@@ -7,3 +7,9 @@ layout: null
 {{o}}/berita-detail.html?id={%- endcapture -%}
 {{o}}/berita-detail.html?id={{ ids | join: gap }}&lang=ms
 {{o}}/pengetahuan.html?edisi=50001&lang=ms
+{{o}}/pengetahuan.html?edisi=50501&lang=ms
+{{o}}/pengetahuan.html?edisi=51001&lang=ms
+{{o}}/pengetahuan.html?edisi=51501&lang=ms
+{{o}}/pengetahuan.html?edisi=52001&lang=ms
+{{o}}/pengetahuan.html?edisi=52501&lang=ms
+{{o}}/pengetahuan.html?edisi=53001&lang=ms
