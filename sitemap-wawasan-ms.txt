@@ -1,0 +1,9 @@
+---
+layout: null
+---
+{%- assign o = site.github.url -%}{%- if site.url and site.url != empty -%}{%- assign o = site.url | append: site.baseurl -%}{%- endif -%}{%- assign o = o | replace_first: 'http://', 'https://' -%}{%- capture a -%}{%- include_relative wawasan/alamat.json -%}{%- endcapture -%}
+{%- capture b -%}{%- include_relative referensi/alamat.json -%}{%- endcapture -%}
+{%- assign ids = a | append: ',' | append: b | remove: '[' | remove: ']' | remove: '"' | split: ',' -%}
+{%- capture gap %}&lang=ms
+{{o}}/berita-detail.html?id={%- endcapture -%}
+{{o}}/berita-detail.html?id={{ ids | slice: 5, 49995 | join: gap }}&lang=ms

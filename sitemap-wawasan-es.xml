@@ -10,5 +10,5 @@ layout: null
 {%- capture prefix -%}<url><loc>{{o}}/berita-detail.html?id={%- endcapture -%}
 {%- capture suffix -%}&amp;lang=es</loc></url>{%- endcapture -%}
 {%- assign gap = suffix | append: prefix -%}
-{{ prefix }}{{ ids | join: gap }}{{ suffix }}
+{{ prefix }}{{ ids | slice: 0, 5 | join: gap }}{{ suffix }}
 </urlset>

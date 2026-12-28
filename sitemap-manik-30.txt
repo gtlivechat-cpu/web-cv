@@ -1,0 +1,9 @@
+---
+layout: null
+---
+{%- assign o = site.github.url -%}{%- if site.url and site.url != empty -%}{%- assign o = site.url | append: site.baseurl -%}{%- endif -%}{%- assign o = o | replace_first: 'http://', 'https://' -%}{% for n in (87002..90000) %}{{o}}/laboratorium.html?produk=MN{{ n | prepend: '000000' | slice: -6, 6 }}
+{{o}}/laboratorium.html?produk=MN{{ n | prepend: '000000' | slice: -6, 6 }}&lang=en
+{{o}}/laboratorium.html?produk=MN{{ n | prepend: '000000' | slice: -6, 6 }}&lang=ms
+{{o}}/laboratorium.html?produk=MN{{ n | prepend: '000000' | slice: -6, 6 }}&lang=fr
+{{o}}/laboratorium.html?produk=MN{{ n | prepend: '000000' | slice: -6, 6 }}&lang=es
+{% endfor %}
