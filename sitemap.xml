@@ -283,4 +283,9 @@ layout: null
   <sitemap><loc>{{o}}/sitemap-wawasan-ms.txt</loc></sitemap>
   <sitemap><loc>{{o}}/sitemap-wawasan-fr.txt</loc></sitemap>
   <sitemap><loc>{{o}}/sitemap-wawasan-es.txt</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-1-id.txt</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-1-en.txt</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-1-ms.txt</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-1-fr.txt</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-1-es.txt</loc></sitemap>
 </sitemapindex>
