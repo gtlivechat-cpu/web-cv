@@ -17,3 +17,10 @@ layout: null
 {{o}}/pengetahuan.html?edisi=79001
 {{o}}/pengetahuan.html?edisi=79501
 {{o}}/pengetahuan.html?edisi=80001
+{{o}}/pengetahuan.html?edisi=80501
+{{o}}/pengetahuan.html?edisi=81001
+{{o}}/pengetahuan.html?edisi=81251
+{{o}}/pengetahuan.html?edisi=81751
+{{o}}/pengetahuan.html?edisi=82251
+{{o}}/pengetahuan.html?edisi=82501
+{{o}}/pengetahuan.html?edisi=83001
