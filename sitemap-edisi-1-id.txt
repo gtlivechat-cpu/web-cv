@@ -43,3 +43,9 @@ layout: null
 {{o}}/pengetahuan.html?edisi=67001
 {{o}}/pengetahuan.html?edisi=67501
 {{o}}/pengetahuan.html?edisi=68001
+{{o}}/pengetahuan.html?edisi=68501
+{{o}}/pengetahuan.html?edisi=69001
+{{o}}/pengetahuan.html?edisi=69501
+{{o}}/pengetahuan.html?edisi=70001
+{{o}}/pengetahuan.html?edisi=70501
+{{o}}/pengetahuan.html?edisi=71001
