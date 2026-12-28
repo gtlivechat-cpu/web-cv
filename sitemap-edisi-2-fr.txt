@@ -43,3 +43,10 @@ layout: null
 {{o}}/pengetahuan.html?edisi=91251&lang=fr
 {{o}}/pengetahuan.html?edisi=91501&lang=fr
 {{o}}/pengetahuan.html?edisi=92001&lang=fr
+{{o}}/pengetahuan.html?edisi=92501&lang=fr
+{{o}}/pengetahuan.html?edisi=93001&lang=fr
+{{o}}/pengetahuan.html?edisi=93501&lang=fr
+{{o}}/pengetahuan.html?edisi=93751&lang=fr
+{{o}}/pengetahuan.html?edisi=94251&lang=fr
+{{o}}/pengetahuan.html?edisi=94751&lang=fr
+{{o}}/pengetahuan.html?edisi=95001&lang=fr
