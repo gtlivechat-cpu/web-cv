@@ -31,3 +31,9 @@ layout: null
 {{o}}/pengetahuan.html?edisi=111001
 {{o}}/pengetahuan.html?edisi=111501
 {{o}}/pengetahuan.html?edisi=112001
+{{o}}/pengetahuan.html?edisi=112501
+{{o}}/pengetahuan.html?edisi=113001
+{{o}}/pengetahuan.html?edisi=113501
+{{o}}/pengetahuan.html?edisi=114001
+{{o}}/pengetahuan.html?edisi=114501
+{{o}}/pengetahuan.html?edisi=115001
