@@ -58,3 +58,8 @@ layout: null
 {{o}}/pengetahuan.html?edisi=97401
 {{o}}/pengetahuan.html?edisi=97501
 {{o}}/pengetahuan.html?edisi=98001
+{{o}}/pengetahuan.html?edisi=98501
+{{o}}/pengetahuan.html?edisi=98751
+{{o}}/pengetahuan.html?edisi=99001
+{{o}}/pengetahuan.html?edisi=99251
+{{o}}/pengetahuan.html?edisi=99501
