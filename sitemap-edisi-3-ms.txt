@@ -25,3 +25,9 @@ layout: null
 {{o}}/pengetahuan.html?edisi=108001&lang=ms
 {{o}}/pengetahuan.html?edisi=108501&lang=ms
 {{o}}/pengetahuan.html?edisi=109001&lang=ms
+{{o}}/pengetahuan.html?edisi=109501&lang=ms
+{{o}}/pengetahuan.html?edisi=110001&lang=ms
+{{o}}/pengetahuan.html?edisi=110501&lang=ms
+{{o}}/pengetahuan.html?edisi=111001&lang=ms
+{{o}}/pengetahuan.html?edisi=111501&lang=ms
+{{o}}/pengetahuan.html?edisi=112001&lang=ms
