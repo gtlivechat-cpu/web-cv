@@ -298,4 +298,9 @@ layout: null
   <sitemap><loc>{{o}}/sitemap-edisi-3-ms.txt</loc></sitemap>
   <sitemap><loc>{{o}}/sitemap-edisi-3-fr.txt</loc></sitemap>
   <sitemap><loc>{{o}}/sitemap-edisi-3-es.txt</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-4-id.txt</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-4-en.txt</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-4-ms.txt</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-4-fr.txt</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-4-es.txt</loc></sitemap>
 </sitemapindex>

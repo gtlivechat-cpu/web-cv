@@ -1,0 +1,13 @@
+---
+layout: null
+---
+{%- assign o = site.github.url -%}{%- if site.url and site.url != empty -%}{%- assign o = site.url | append: site.baseurl -%}{%- endif -%}{%- assign o = o | replace_first: 'http://', 'https://' -%}{%- capture a -%}{%- include_relative referensi/jalur.json -%}{%- endcapture -%}
+{%- assign ids = a | remove: '[' | remove: ']' | remove: '"' | split: ',' -%}
+{%- capture gap %}&lang=fr
+{{o}}/berita-detail.html?id={%- endcapture -%}
+{{o}}/berita-detail.html?id={{ ids | join: gap }}&lang=fr
+{{o}}/pengetahuan.html?edisi=125001&lang=fr
+{{o}}/pengetahuan.html?edisi=125501&lang=fr
+{{o}}/pengetahuan.html?edisi=126001&lang=fr
+{{o}}/pengetahuan.html?edisi=126501&lang=fr
+{{o}}/pengetahuan.html?edisi=127001&lang=fr

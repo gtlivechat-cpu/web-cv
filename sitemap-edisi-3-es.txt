@@ -55,3 +55,4 @@ layout: null
 {{o}}/pengetahuan.html?edisi=123001&lang=es
 {{o}}/pengetahuan.html?edisi=123501&lang=es
 {{o}}/pengetahuan.html?edisi=124001&lang=es
+{{o}}/pengetahuan.html?edisi=124501&lang=es
