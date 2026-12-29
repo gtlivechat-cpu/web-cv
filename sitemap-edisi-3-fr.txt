@@ -49,3 +49,9 @@ layout: null
 {{o}}/pengetahuan.html?edisi=120001&lang=fr
 {{o}}/pengetahuan.html?edisi=120501&lang=fr
 {{o}}/pengetahuan.html?edisi=121001&lang=fr
+{{o}}/pengetahuan.html?edisi=121501&lang=fr
+{{o}}/pengetahuan.html?edisi=122001&lang=fr
+{{o}}/pengetahuan.html?edisi=122501&lang=fr
+{{o}}/pengetahuan.html?edisi=123001&lang=fr
+{{o}}/pengetahuan.html?edisi=123501&lang=fr
+{{o}}/pengetahuan.html?edisi=124001&lang=fr
