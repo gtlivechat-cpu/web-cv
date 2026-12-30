@@ -53,3 +53,6 @@ layout: null
 {{o}}/pengetahuan.html?edisi=147001&lang=fr
 {{o}}/pengetahuan.html?edisi=147501&lang=fr
 {{o}}/pengetahuan.html?edisi=148001&lang=fr
+{{o}}/pengetahuan.html?edisi=148501&lang=fr
+{{o}}/pengetahuan.html?edisi=149001&lang=fr
+{{o}}/pengetahuan.html?edisi=149501&lang=fr
