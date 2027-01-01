@@ -284,6 +284,8 @@ const resourceIntegrity = {
   "wawasan/amfibi-01.json":[569702,"8e6ja3fyBTc6uhXbYy5w/TzeMHJbuUedPgMqg+dlrkcmyKAagoNaPphftTlg2FsTBlbhsJMV/QdtaMBhAGNMPg=="],
   "wawasan/pasang-01.json":[724346,"abpR5exlVKWvmJj3OgczcnfE31PwDF0UFfwbeQnN3PE0wX3DP23z2ffqq7k1JzTj7ou8bSFUHfCjbDGiiMaYPQ=="],
   "bacaan-praktis.json":[106832,"oJN3G9SvJMvVb121G19Ch7bfYofHwtBGKdTBbul148AMYUSDlCVextL4Pjwaio9QsZxoRBdx5SdyO62DVJVW/g=="],"teks-praktis.json":[394953,"cCnv42RjQJ3Kd25AYH8mz2aD3/7nmGyPmHZhbJbOYuJH0yxgxOZ0VkDtBUa6DupRYw+BXQzxlqdjdbd4DHzNjA=="],
+  "katalog-manik-rl01.json": [207961,"03aoOuJbClqYtqAm7w6gAFz7x45rN6ywwnDIYlV9T6FcnwNuffJ89/waBGgsH7eVDMKH5nK9Fv/2dCk+q3kG4A=="],
+  "katalog-manik-rlteks.json": [132508,"RcC70PjmPEzvyYk077oZIucUu/b3oOBwcI19HGmTL1tP5FBOpn0YbzmZgZV5nyMIoRok150g0qxg8L/EwwCQiw=="],
   "katalog-manik-1.json": [1277717,"Eq99s7A91pQSpzT+S6Xov5wN4yPCg0cC7Y9E4SnAV7Z5kwHkJSMj1ObH4SNCF9rTzybznT1u5EmAqxjWuswiPw=="],
   "katalog-manik-2.json": [1289993,"mzNPZORrHx98wjMwS6X4ZYe+Zbt7U0Go/DngwixMHt5oyUOVnpWVj1jSwgj/MmykUFkWodC8iJXZLzX47+pTOw=="],
   "katalog-manik-teks.json": [550236,"bdvxkLvZ+RS/lKzvm2JaBa+C2HngVry5U7pZHiyuNdxGa0/lcDi+jYoExmZPlOl6usCGuiN/qN+u+XR4F9RCfw=="],
@@ -1552,7 +1554,7 @@ async function wawasanRecord(env,origin,code,lang){
     image:'./logo-cv-multi-usaha-mandiri.webp',imageAlt:'CV MULTI USAHA MANDIRI',
     articleBody:'<div itemprop="articleBody">'+body+'</div>',takeaways:item.takeaways};
 }
-const wawasanMaps=Object.freeze({"sitemap-wawasan-02.xml":["referensi/sitemap-wawasan-02.xml",796,"bFq72C05OE/6a9xJ4ui6aRzkV3G5toA6kjoSfLWc8Hjc5NuihAtSF4tRlHx5CH6YeNdtK6W1pJ0OSN+vngRy+w=="],"sitemap-wawasan-02.txt":["referensi/sitemap-wawasan-02.txt",711177,"SVR98dQUu5PZ382Ceb5rcrICVrbTi2hYIg1HNLPWvzMt7WbmRDnlCHgOIUkYNvFmVq1EcL0zg5OAY2Ivp67UPw=="],"sitemap-wawasan-04.xml":["referensi/sitemap-wawasan-04.xml",786,"VeSLk/ImD7k9jFcPBO4SUgDblxktjeogBZgYVqgCRqeDG9LuMs2+kJr8cFU8MFRRGlz0/ccjpMF/wkgpoOc0/g=="],"sitemap-wawasan-04.txt":["referensi/sitemap-wawasan-04.txt",735732,"x1Uao/uKQ2IudlUQLrdb/e1vZG7EZ2/3moVVhp/6g0vCF7YULck+D6VzjUn2etzXZBumYm5T4fYq8JrLWMJBqg=="],"sitemap-wawasan-06.xml":["referensi/sitemap-wawasan-06.xml",806,"rXvn4ePcLd1QE5PeIY0HQ4eJT2Bdypw0bbWr8prPaRYZdt4oEyunT8F1FJFC14U3NHtfyW9zq9PsYGtB22272Q=="],"sitemap-wawasan-06.txt":["referensi/sitemap-wawasan-06.txt",755157,"pUIeaSGGUJzQVe4vWWTim/KP7zrBgMb4Uj9iOtJ4gnQBY/b/4JsgVBmKoPhZ1jVCtkf7rxrGiGJSMOEl7XYdPg=="],"sitemap-wawasan-08.xml":["referensi/sitemap-wawasan-08.xml",821,"AFXUGqyVDrfS/reatLeutasnwmnZXVB+0otykeWeMLOuxiD3LWiLNea9X1bDJFXRddO79cxae61bnTsB5k9CmA=="],"sitemap-wawasan-08.txt":["referensi/sitemap-wawasan-08.txt",819037,"GKIs8HvutirvOWxnuOJ7h7GoFIdcRqQzKbblbBJxpHxRSuKg2vtdlQ7uOCAq8NxTvTgfKuKJCyEj8RvFPVRCeQ=="],"sitemap-wawasan-10.xml":["referensi/sitemap-wawasan-10.xml",851,"2C6ZRHjwm1Bm2q5SSWzDVLM1NN2OMff8HXu545AdAWEKSDl+yCBgWpOQOLlV9kbm1E6vm1KBrMziPhswjqHfFw=="],"sitemap-wawasan-10.txt":["referensi/sitemap-wawasan-10.txt",777467,"qTpFgFrLjIpXm36lJjV3U/6HLD04i5PdWmDbrjv5O9ZQQ1Zo+ylkITe23N7lQfDi95upll0Cdr6OqYmxMMJ4HA=="],"sitemap-wawasan-12.xml":["referensi/sitemap-wawasan-12.xml",1006,"ps5g3jtB0hcxPvS9gwT+jAmrx8BUED+Oh14AWNLZwJp9ozuayEDhnt3IG4TihladxqSvGVxe4jJXGnoovaAYwg=="],"sitemap-wawasan-12.txt":["referensi/sitemap-wawasan-12.txt",942307,"9YnsDD26IaSEXRTf5UL7ZkFKFXphk+voguz8uQsj01+hsfFOxTYbQaYPR083NvzE/eDxjE5z1pcwGpvAg4Gl7g=="],"sitemap-wawasan-14.xml":["referensi/sitemap-wawasan-14.xml",796,"LAGwLm7wRa+aYwUZzfNDA6JHo1tI8ksmb+LeT5G4A4GM4QNGtONvSwOCKrXG2S0x4qqAVM9RAyIfiQNqn267DA=="],"sitemap-wawasan-14.txt":["referensi/sitemap-wawasan-14.txt",780922,"wclb7n6cNcAO/rdrR3GRKlx/62EmQgf3YV0U1rbehI7aY2SGQIuS2lkoNGkbcIPjfBjjfoxG8A2xTXrRrfnk7Q=="],"sitemap-wawasan-16.xml":["referensi/sitemap-wawasan-16.xml",826,"20P4zzu8btWIdQCqIUDkcQGJOLRxDWN0Iaco6BupX0Mtis04B+xMqGcp2MGb9Cbpf5DaypaFuPhdTZpn9EwdPQ=="],"sitemap-wawasan-16.txt":["referensi/sitemap-wawasan-16.txt",832752,"J0GD2WQJA2eE8z39Rd8/OawxZ3Gyf19JZloH2VavVENPKoVkEfl5bo/hcwCS++aP0hYCZGaze8yIyk/Gl0S3Nw=="],"sitemap-wawasan-18.xml":["referensi/sitemap-wawasan-18.xml",861,"zTkrB6MHSBoUMFleTLiH9JqhH7YPCwFbWUI3L7U8AW+HSBfUVOGYT72TSQnxE9UPRTGtRQtYdGjwQgXU+a68RA=="],"sitemap-wawasan-18.txt":["referensi/sitemap-wawasan-18.txt",48762,"4sA9YHEXIiLCnX4t1QQbbTKw9xLnZT477bm7jTqSz0peTUXkGyloz/+b0D+u/2WPVsRPRt39raMGqSCSc09DgQ=="],"sitemap-wawasan-01.xml":["wawasan/sitemap-wawasan-01.xml",786,"kMCZthZjSJ6j0yRkGDHRktnK31bS0dSd9pE4Xbz7bjdBPkRfCZVCM0O3M5GXAxqiOTquK2g7nZafJpvcMcolug=="],"sitemap-wawasan-01.txt":["wawasan/sitemap-wawasan-01.txt",706467,"4VDooxXV79L8M/kGL+vTLPH9VK6wGszGPFa/qUjrBD2oN8NMyvNnyvLrCBruPjNhYdxXxJb1nXcXuAxUcoqQnw=="],"sitemap-wawasan-03.xml":["wawasan/sitemap-wawasan-03.xml",801,"hwAa6TNK5RYH43aTe/fECKNS5wKq5ru4f8wm++bpy+XEvnZz+MHMXCgAOLS1ygO+mMZBVjFz1ocjvTZJe9zTQA=="],"sitemap-wawasan-03.txt":["wawasan/sitemap-wawasan-03.txt",712457,"10WNiTNdy6JQji7SAsMapj70BvAlq4hdIQrvZBT+Rak1ocdLI28700IC7LnF5RWqASJQW4oPAP+oA6WCq8/3Ew=="],"sitemap-wawasan-05.xml":["wawasan/sitemap-wawasan-05.xml",796,"t00rceXTfLWSjpfNsjOkpXyDyymlOnJ5dGcorA6N5zUGCyDb0AeiLUThbiS1/8vF3SfWtw8oJVe6nP4t1YglOw=="],"sitemap-wawasan-05.txt":["wawasan/sitemap-wawasan-05.txt",754852,"lBF7HxLRhfGv29PQYbD9xUOX8J0+WRrXlY8wzudnonTuInaeVnzsbXAdfAVFBgHSmMArx46N7EiHnBKAzXbEBg=="],"sitemap-wawasan-07.xml":["wawasan/sitemap-wawasan-07.xml",856,"tn7mjX8MRo+2cUm4AXPVUG2QezSCj0OweOr8nGtMj6CWh1lyCpAaMGUqqWsNz/kheKXq++7qIl1VgqShRqzVtQ=="],"sitemap-wawasan-07.txt":["wawasan/sitemap-wawasan-07.txt",801702,"91ihSyTw3gb2QR8jW1nifi5wQDyaFoJV5GezGoqpA2hvrMmdmJ7GRBlqyjmISxE7H+8T2xv2LF4+g2Bma1Yf6A=="],"sitemap-wawasan-09.xml":["wawasan/sitemap-wawasan-09.xml",851,"eIa3OXhNtb+cmrdYZDNo6Qp7lvKmN/yS6+Gk0I4d8vIN7ozMoY/jWm4b0Gtc2qcwTf5tarWHMEOe8bQ51ug8aw=="],"sitemap-wawasan-09.txt":["wawasan/sitemap-wawasan-09.txt",784522,"QPyi+A5zrao4/t4j+4t3M0SaAv9T6Nf44VaMM4LeBtZS/wk48gjQ7KXfTCApNsXily6acPriSQQkiS9ylK89pw=="],"sitemap-wawasan-11.xml":["wawasan/sitemap-wawasan-11.xml",806,"yQjUoOHKKT2MZzC4CLkEZlyA8QINyB/rk1ZBkbUYkaKVB+vENkjcaACcQCnhfItKp0twpeWC4UI0s8ZT0wgn+Q=="],"sitemap-wawasan-11.txt":["wawasan/sitemap-wawasan-11.txt",816912,"A9rL2OUwtGXVf7lphAwa6DLsgUqAhY3xT6yFQ6ligqH5EM4fVyg23uX6utnqbrmxPs3Ti99h8FoupAjWw/wpUA=="],"sitemap-wawasan-13.xml":["wawasan/sitemap-wawasan-13.xml",806,"H6WI52kWCq/+af/4DrvQ0dzANI6WkXsT+XYLNe8bKk5eyHsnt+ytLtTANs5kdIVuU1+LWddgfcEKdA41OB+0Fg=="],"sitemap-wawasan-13.txt":["wawasan/sitemap-wawasan-13.txt",720517,"VLspWWEwTHpBIAAmBLu0fNI6cw/IqWmplSx1bgfQxbyunxI/4InDcAEklKWmuMc36LqO2ngp/er0x4PoYOgZAg=="],"sitemap-wawasan-15.xml":["wawasan/sitemap-wawasan-15.xml",871,"HcJxx2QBkRNwPnf4HUmsEqgVnVGZwD1B79bITT66Mqga3IMIRkT24bNzLKjiHbBUy7aIyFA3QJ3K3pU0oDSCTw=="],"sitemap-wawasan-15.txt":["wawasan/sitemap-wawasan-15.txt",762062,"ve0u0SpoJ7LC2xza6Dz2wbhXcTOm+nU6D6SuPrsix6nr6mB5rLQtuqqQpcUiUNImFFhfqDiGlzTtCBv9N6DCEA=="],"sitemap-wawasan-17.xml":["wawasan/sitemap-wawasan-17.xml",801,"mW4RHkan6/IbgyB4qnMdO0DRL6jaUE+z9zirx2o8dsfPF5g2426RRdlC3p4KL9NKhsiNriktEY4+UvFV1nYC2A=="],"sitemap-wawasan-17.txt":["wawasan/sitemap-wawasan-17.txt",840417,"kM2m4drMItlBzT9dhl59RHD5qUm6VEN9gqCgcQM8NBYp1sxGwU+dQx8TTNEt5nXPNpllJK5Y5ypMCAjo6Xf3tw=="]});
+const wawasanMaps=Object.freeze({"sitemap-ruang-01.txt":["sitemap-ruang-01.txt",212284,"csn4Rn/N4xTHcBMcVvXMvhwZnZZXBYJ+T6HWDI05y4WWi3JXmQiCtfWBLM+64pCBj7By/PtYhyO6wAqM6H9XFQ=="],"sitemap-wawasan-02.xml":["referensi/sitemap-wawasan-02.xml",796,"bFq72C05OE/6a9xJ4ui6aRzkV3G5toA6kjoSfLWc8Hjc5NuihAtSF4tRlHx5CH6YeNdtK6W1pJ0OSN+vngRy+w=="],"sitemap-wawasan-02.txt":["referensi/sitemap-wawasan-02.txt",711177,"SVR98dQUu5PZ382Ceb5rcrICVrbTi2hYIg1HNLPWvzMt7WbmRDnlCHgOIUkYNvFmVq1EcL0zg5OAY2Ivp67UPw=="],"sitemap-wawasan-04.xml":["referensi/sitemap-wawasan-04.xml",786,"VeSLk/ImD7k9jFcPBO4SUgDblxktjeogBZgYVqgCRqeDG9LuMs2+kJr8cFU8MFRRGlz0/ccjpMF/wkgpoOc0/g=="],"sitemap-wawasan-04.txt":["referensi/sitemap-wawasan-04.txt",735732,"x1Uao/uKQ2IudlUQLrdb/e1vZG7EZ2/3moVVhp/6g0vCF7YULck+D6VzjUn2etzXZBumYm5T4fYq8JrLWMJBqg=="],"sitemap-wawasan-06.xml":["referensi/sitemap-wawasan-06.xml",806,"rXvn4ePcLd1QE5PeIY0HQ4eJT2Bdypw0bbWr8prPaRYZdt4oEyunT8F1FJFC14U3NHtfyW9zq9PsYGtB22272Q=="],"sitemap-wawasan-06.txt":["referensi/sitemap-wawasan-06.txt",755157,"pUIeaSGGUJzQVe4vWWTim/KP7zrBgMb4Uj9iOtJ4gnQBY/b/4JsgVBmKoPhZ1jVCtkf7rxrGiGJSMOEl7XYdPg=="],"sitemap-wawasan-08.xml":["referensi/sitemap-wawasan-08.xml",821,"AFXUGqyVDrfS/reatLeutasnwmnZXVB+0otykeWeMLOuxiD3LWiLNea9X1bDJFXRddO79cxae61bnTsB5k9CmA=="],"sitemap-wawasan-08.txt":["referensi/sitemap-wawasan-08.txt",819037,"GKIs8HvutirvOWxnuOJ7h7GoFIdcRqQzKbblbBJxpHxRSuKg2vtdlQ7uOCAq8NxTvTgfKuKJCyEj8RvFPVRCeQ=="],"sitemap-wawasan-10.xml":["referensi/sitemap-wawasan-10.xml",851,"2C6ZRHjwm1Bm2q5SSWzDVLM1NN2OMff8HXu545AdAWEKSDl+yCBgWpOQOLlV9kbm1E6vm1KBrMziPhswjqHfFw=="],"sitemap-wawasan-10.txt":["referensi/sitemap-wawasan-10.txt",777467,"qTpFgFrLjIpXm36lJjV3U/6HLD04i5PdWmDbrjv5O9ZQQ1Zo+ylkITe23N7lQfDi95upll0Cdr6OqYmxMMJ4HA=="],"sitemap-wawasan-12.xml":["referensi/sitemap-wawasan-12.xml",1006,"ps5g3jtB0hcxPvS9gwT+jAmrx8BUED+Oh14AWNLZwJp9ozuayEDhnt3IG4TihladxqSvGVxe4jJXGnoovaAYwg=="],"sitemap-wawasan-12.txt":["referensi/sitemap-wawasan-12.txt",942307,"9YnsDD26IaSEXRTf5UL7ZkFKFXphk+voguz8uQsj01+hsfFOxTYbQaYPR083NvzE/eDxjE5z1pcwGpvAg4Gl7g=="],"sitemap-wawasan-14.xml":["referensi/sitemap-wawasan-14.xml",796,"LAGwLm7wRa+aYwUZzfNDA6JHo1tI8ksmb+LeT5G4A4GM4QNGtONvSwOCKrXG2S0x4qqAVM9RAyIfiQNqn267DA=="],"sitemap-wawasan-14.txt":["referensi/sitemap-wawasan-14.txt",780922,"wclb7n6cNcAO/rdrR3GRKlx/62EmQgf3YV0U1rbehI7aY2SGQIuS2lkoNGkbcIPjfBjjfoxG8A2xTXrRrfnk7Q=="],"sitemap-wawasan-16.xml":["referensi/sitemap-wawasan-16.xml",826,"20P4zzu8btWIdQCqIUDkcQGJOLRxDWN0Iaco6BupX0Mtis04B+xMqGcp2MGb9Cbpf5DaypaFuPhdTZpn9EwdPQ=="],"sitemap-wawasan-16.txt":["referensi/sitemap-wawasan-16.txt",832752,"J0GD2WQJA2eE8z39Rd8/OawxZ3Gyf19JZloH2VavVENPKoVkEfl5bo/hcwCS++aP0hYCZGaze8yIyk/Gl0S3Nw=="],"sitemap-wawasan-18.xml":["referensi/sitemap-wawasan-18.xml",861,"zTkrB6MHSBoUMFleTLiH9JqhH7YPCwFbWUI3L7U8AW+HSBfUVOGYT72TSQnxE9UPRTGtRQtYdGjwQgXU+a68RA=="],"sitemap-wawasan-18.txt":["referensi/sitemap-wawasan-18.txt",48762,"4sA9YHEXIiLCnX4t1QQbbTKw9xLnZT477bm7jTqSz0peTUXkGyloz/+b0D+u/2WPVsRPRt39raMGqSCSc09DgQ=="],"sitemap-wawasan-01.xml":["wawasan/sitemap-wawasan-01.xml",786,"kMCZthZjSJ6j0yRkGDHRktnK31bS0dSd9pE4Xbz7bjdBPkRfCZVCM0O3M5GXAxqiOTquK2g7nZafJpvcMcolug=="],"sitemap-wawasan-01.txt":["wawasan/sitemap-wawasan-01.txt",706467,"4VDooxXV79L8M/kGL+vTLPH9VK6wGszGPFa/qUjrBD2oN8NMyvNnyvLrCBruPjNhYdxXxJb1nXcXuAxUcoqQnw=="],"sitemap-wawasan-03.xml":["wawasan/sitemap-wawasan-03.xml",801,"hwAa6TNK5RYH43aTe/fECKNS5wKq5ru4f8wm++bpy+XEvnZz+MHMXCgAOLS1ygO+mMZBVjFz1ocjvTZJe9zTQA=="],"sitemap-wawasan-03.txt":["wawasan/sitemap-wawasan-03.txt",712457,"10WNiTNdy6JQji7SAsMapj70BvAlq4hdIQrvZBT+Rak1ocdLI28700IC7LnF5RWqASJQW4oPAP+oA6WCq8/3Ew=="],"sitemap-wawasan-05.xml":["wawasan/sitemap-wawasan-05.xml",796,"t00rceXTfLWSjpfNsjOkpXyDyymlOnJ5dGcorA6N5zUGCyDb0AeiLUThbiS1/8vF3SfWtw8oJVe6nP4t1YglOw=="],"sitemap-wawasan-05.txt":["wawasan/sitemap-wawasan-05.txt",754852,"lBF7HxLRhfGv29PQYbD9xUOX8J0+WRrXlY8wzudnonTuInaeVnzsbXAdfAVFBgHSmMArx46N7EiHnBKAzXbEBg=="],"sitemap-wawasan-07.xml":["wawasan/sitemap-wawasan-07.xml",856,"tn7mjX8MRo+2cUm4AXPVUG2QezSCj0OweOr8nGtMj6CWh1lyCpAaMGUqqWsNz/kheKXq++7qIl1VgqShRqzVtQ=="],"sitemap-wawasan-07.txt":["wawasan/sitemap-wawasan-07.txt",801702,"91ihSyTw3gb2QR8jW1nifi5wQDyaFoJV5GezGoqpA2hvrMmdmJ7GRBlqyjmISxE7H+8T2xv2LF4+g2Bma1Yf6A=="],"sitemap-wawasan-09.xml":["wawasan/sitemap-wawasan-09.xml",851,"eIa3OXhNtb+cmrdYZDNo6Qp7lvKmN/yS6+Gk0I4d8vIN7ozMoY/jWm4b0Gtc2qcwTf5tarWHMEOe8bQ51ug8aw=="],"sitemap-wawasan-09.txt":["wawasan/sitemap-wawasan-09.txt",784522,"QPyi+A5zrao4/t4j+4t3M0SaAv9T6Nf44VaMM4LeBtZS/wk48gjQ7KXfTCApNsXily6acPriSQQkiS9ylK89pw=="],"sitemap-wawasan-11.xml":["wawasan/sitemap-wawasan-11.xml",806,"yQjUoOHKKT2MZzC4CLkEZlyA8QINyB/rk1ZBkbUYkaKVB+vENkjcaACcQCnhfItKp0twpeWC4UI0s8ZT0wgn+Q=="],"sitemap-wawasan-11.txt":["wawasan/sitemap-wawasan-11.txt",816912,"A9rL2OUwtGXVf7lphAwa6DLsgUqAhY3xT6yFQ6ligqH5EM4fVyg23uX6utnqbrmxPs3Ti99h8FoupAjWw/wpUA=="],"sitemap-wawasan-13.xml":["wawasan/sitemap-wawasan-13.xml",806,"H6WI52kWCq/+af/4DrvQ0dzANI6WkXsT+XYLNe8bKk5eyHsnt+ytLtTANs5kdIVuU1+LWddgfcEKdA41OB+0Fg=="],"sitemap-wawasan-13.txt":["wawasan/sitemap-wawasan-13.txt",720517,"VLspWWEwTHpBIAAmBLu0fNI6cw/IqWmplSx1bgfQxbyunxI/4InDcAEklKWmuMc36LqO2ngp/er0x4PoYOgZAg=="],"sitemap-wawasan-15.xml":["wawasan/sitemap-wawasan-15.xml",871,"HcJxx2QBkRNwPnf4HUmsEqgVnVGZwD1B79bITT66Mqga3IMIRkT24bNzLKjiHbBUy7aIyFA3QJ3K3pU0oDSCTw=="],"sitemap-wawasan-15.txt":["wawasan/sitemap-wawasan-15.txt",762062,"ve0u0SpoJ7LC2xza6Dz2wbhXcTOm+nU6D6SuPrsix6nr6mB5rLQtuqqQpcUiUNImFFhfqDiGlzTtCBv9N6DCEA=="],"sitemap-wawasan-17.xml":["wawasan/sitemap-wawasan-17.xml",801,"mW4RHkan6/IbgyB4qnMdO0DRL6jaUE+z9zirx2o8dsfPF5g2426RRdlC3p4KL9NKhsiNriktEY4+UvFV1nYC2A=="],"sitemap-wawasan-17.txt":["wawasan/sitemap-wawasan-17.txt",840417,"kM2m4drMItlBzT9dhl59RHD5qUm6VEN9gqCgcQM8NBYp1sxGwU+dQx8TTNEt5nXPNpllJK5Y5ypMCAjo6Xf3tw=="]});
 function expandMap(source,origin,plain){
   // The edge worker always expands the full, origin-relative source.
   const bundle="{% capture bundle -%}{%- include sitemap-cache.liquid origin=o -%}{%- endcapture -%}{%- if bundle == 'hit' -%}";
@@ -8839,7 +8841,7 @@ function nativeDetailModel(record,cp,lang,fields){
   const key=record.key,lab=record.kind==='lab',safe=value=>String(value??'').replace(/\b[a-z0-9][a-z0-9_.-]*\.webp\b/gi,key.toUpperCase()),code=safe(record.reference||record.sku||key.toUpperCase());
   const brand=DiracGuide.identify(lab,record.name||cp.name,record.brand||fields?.brand,record.visual),brandUnknown=DiracGuide.possible(record.sku)?['Novus Biologicals (indikasi kode, perlu konfirmasi)','Novus Biologicals (code hint, please confirm)','Novus Biologicals (petunjuk kod, perlu disahkan)','Novus Biologicals (indice du code à confirmer)','Novus Biologicals (indicio del código por confirmar)'][i]:['Merek belum terverifikasi','Brand not verified','Jenama belum disahkan','Marque non vérifiée','Marca no verificada'][i],catalog=safe(record.sku||fields?.catalog||''),unit=cp.unit||fields?.unit||'';
   const title=safe(cp.name.trim()),category=cp.category;
-  const facts=[[word('type'),cp.topic||category],[word('cat'),category],[word('sku'),code],[word('catalog'),catalog||word('unknown')],[word('brand'),brand||brandUnknown],[word('unit'),unit||word('unknown')],[word('status'),word('confirm')],[word('price'),word('quote')]];
+  const facts=[[word('type'),cp.topic||category],[word('cat'),category],[cp.refLabel?cp.facts[0][0]:word('sku'),code],[cp.refLabel||word('catalog'),catalog||word('unknown')],[word('brand'),brand||brandUnknown],[word('unit'),unit||word('unknown')],[word('status'),word('confirm')],[word('price'),word('quote')]];
   for (const row of cp.facts) if (row[1] && !facts.some(f=>f[1]===row[1])) facts.push([row[0],row[1]]);
   if (record.reference && !facts.some(f=>f[1]===safe(record.reference))) facts.push([word('ref'),safe(record.reference)]);
   if (record.bottle_volume && !facts.some(f=>f[0]===word('bottle'))) facts.push([word('bottle'),record.bottle_volume]);
@@ -9660,7 +9662,96 @@ function manikCore(read){
  return {total,listed,before,offset,langs,ready,group,row,subject,target,title,product,image,code,bytes,get topics(){return topics}};
 }
 
-function manikView(core){
+function ruangLab(read){
+ 'use strict';
+ const series=["prismalab"],total=series.length*1000,cache=new Map(),langs=['id','en','ms','fr','es'];
+ const listed=n=>Number.isSafeInteger(n)&&n>=0&&n<total;
+ const code=n=>'RL'+String(n+1).padStart(6,'0');
+ const photo=n=>{
+  if(!listed(n))throw Error('Unknown equipment');
+  const group=series[Math.floor(n/1000)],file=group+(n%1000+1)+(group==='ruanglab'?'.webp':'.avif');
+  if(!/^[a-z]+lab\d{1,4}\.(?:avif|webp)$/.test(file))throw Error('Invalid file');
+  return {src:'https://gtlivechat-cpu.github.io/ruanglab/'+file,file};
+ };
+ async function unpack(name){
+  const {encoding,size,data}=await read(name);
+  if(encoding!=='deflate-base64-v1'||!Number.isSafeInteger(size)||size<2||size>=15000000||typeof data!=='string')throw Error('Invalid packet');
+  const raw=Uint8Array.fromBase64?Uint8Array.fromBase64(data):Uint8Array.from(atob(data),c=>c.charCodeAt(0));
+  const out=new Uint8Array(size);let at=0;
+  await new Blob([raw]).stream().pipeThrough(new DecompressionStream('deflate')).pipeTo(new WritableStream({write(chunk){
+   if(!chunk.length||at+chunk.length>size)throw Error('Invalid packet size');
+   out.set(chunk,at);at+=chunk.length;
+  }}));
+  if(at!==size)throw Error('Incomplete packet');
+  return JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(out));
+ }
+ const open=k=>{
+  if(!cache.has(k))cache.set(k,unpack('katalog-manik-rl'+k+'.json'));
+  return cache.get(k);
+ };
+ const ready=()=>open('teks');
+ const rows=async k=>{
+  if(!Number.isSafeInteger(k)||k<0||k>=series.length)throw Error('Invalid equipment group');
+  const data=await open(String(k+1).padStart(2,'0'));
+  if(data.length!==1000)throw Error('Missing equipment group');
+  return data;
+ };
+ const row=async n=>{
+  if(!listed(n))throw Error('Invalid equipment number');
+  const r=(await rows(Math.floor(n/1000)))[n%1000];
+  if(r.n!==n)throw Error('Invalid equipment record');
+  return r;
+ };
+ let pending;
+ const all=()=>pending??=Promise.all(series.map((s,k)=>rows(k))).then(a=>a.flat());
+ const placeholder=n=>{
+  if(!listed(n))throw Error('Invalid equipment number');
+  const id=code(n);
+  return {mn:true,rl:true,n,id,names:[id,id,id,id,id]};
+ };
+ function route(url){
+  const p=url.searchParams,i=langs.indexOf(p.get('lang')??'id'),key=p.get('produk');
+  if(!/^RL\d{6}$/.test(key)||p.getAll('produk').length!==1||i<0||p.getAll('lang').length>1||
+    ['sku','topik','seri','kategori','halaman'].some(k=>p.has(k)))return null;
+  const n=Number(key.slice(2))-1;
+  return listed(n)&&key===code(n)?{q:{produk:key},i,n}:null;
+ }
+ async function product(n,i){
+  const [{copy},r]=await Promise.all([ready(),row(n)]);
+  const clean=a=>a.filter(Boolean).join(' '),terms=r=>r.traits.map(t=>t[i]).join(', ');
+  const [m,f,p,s,count]=r.mode,id=code(n),name=r.t[i],cat=r.category[i],spec=r.spec?.[i],kind=r.kind[i];
+  const args={id,title:name,code:r.code,brand:r.brand,role:r.role[i],model:r.model,cat,spec,kind,terms:terms(r)};
+  const text=(k,more)=>copy[k][i].replace(/\$([a-zA-Z]+)/g,(_,v)=>more?.[v]??args[v]).trim();
+  const headings=[],head=k=>{const h=text(k);headings.push(h);return h};
+  const section=k=>[head(k+'0'),text(k+'1'),text(k+'2'),text(k+'3')];
+  const related=r.near.map(j=>n-n%1000+j);
+  const seen=new Set([args.role]),comparison=(await Promise.all(related.map(row))).map((v,j)=>{
+   const otherSpec=v.spec?.[i],task=seen.has(v.role[i])?'':v.role[i];
+   seen.add(v.role[i]);
+   const extra={other:v.t[i],key:v.code,maker:v.brand,task,otherSpec,otherModel:v.model,otherTerms:terms(v),shared:r.shared?.[i],diff:r.diff?.[i]};
+   const part=k=>text(k,extra);
+   const pair=!j&&spec&&otherSpec;
+   const choice=pair?r.diff?'distance':spec===otherSpec?'sameSize':'twoSpecs':!j?r.sameRole?'identicalPurpose':'purposeGap':j===1?r.shared?'common':'different':v.brand===r.brand?'sameMake':'differentMake';
+   return clean([part('near'),!pair&&otherSpec&&part('otherSpec'),v.model&&part('otherModel'),j===1&&v.traits.length&&part('otherTraits'),part(choice)]);
+  });
+  const description=[
+   head('record'),text('product'),r.model&&text('which'),text(spec?'detail':'missing'),r.traits.length&&text('traits'),
+   ...section(r.group),...section(m),...section(f),head('refTitle'),text(s),
+   head('compare'),text('compareIntro'),...comparison,...section(p),text(p+'4'),
+   ...(count?[head('mathTitle'),text('math',{need:28,size:12,low:2,subtotal:24,short:4,lots:3,total:36,left:8}),text('mathNote')]:
+    [head('setupTitle'),text('setup'),text('setupNote')]),
+   head('photoTitle'),text('photoNotes'),text('details'),head('request'),text('brief',{brief:text(spec?'askSpec':'askChoice')}),text('receipt'),text('supply')
+  ].filter(Boolean);
+  const keywords=[...new Set([name,r.brand,r.code,r.model,cat,spec,...r.traits.map(v=>v[i]),text('topic'),text('market'),text('advice')].filter(Boolean))].join(', ');
+  const summary=[name,r.brand,r.code,spec].filter(Boolean).join(' · ')+'. '+args.role;
+  const record={key:id,kind:'lab',image:photo(n).src,name,brand:r.brand,sku:r.code,reference:id};
+  const local={name,category:cat,topic:text('topic'),summary,keywords,alt:name+' · '+r.code,description,headings,unit:'',
+   facts:[[text('identifier'),id],[text('topic'),r.brand],[text('model'),r.model],[text('qty'),spec||''],[text('qual'),args.terms]],refLabel:kind,related};
+  return {record,local,notice:[text('illustration')]};
+ }
+ return {series,total,listed,code,photo,ready,row,all,placeholder,product,route};
+}
+function manikView(core,rl){
  const {langs}=core;
  const copy={
  lab:['Katalog laboratorium','Laboratory catalogue','Katalog makmal','Catalogue de laboratoire','Catálogo de laboratorio'],
@@ -9717,13 +9808,20 @@ function manikView(core){
  }
  const brand='CV MULTI USAHA MANDIRI';
  async function render(url){
-  const d=data=await core.ready(),args=route(url,d);
+  const equipment=rl&&/^RL/.test(url.searchParams.get('produk')||'');
+  const d=equipment?null:data=await core.ready(),args=equipment?rl.route(url):route(url,d);
   if(!args)return null;
   const {i,q,n,pg,cat,g,size,count,max}=args,t=k=>tr(k,i),base=new URL('./',url);
   const absolute=j=>new URL(path(q,j),base).href;
   const crumbs=[a(lab(i),t('lab'))];
   let heading,summary,keywords,image='',content,item;
-  if(n!==-1){
+  if(equipment){
+   const current=await rl.product(n,i),{record,local}=current;
+   heading=record.name+' · '+record.brand+' · '+record.sku;
+   keywords=local.keywords;summary=local.summary;image=record.image;
+   item={...current,category:path({cari:local.category},i)+'#katalog',series:path({cari:record.brand},i)+'#katalog',
+    canonical:absolute(i),back:path({},i)+'#katalog'};
+  }else if(n!==-1){
    const r=await core.row(n),p=core.product(n,r,i);
    const category=path({kategori:core.topics[r[2]]},i),part=Math.floor((core.before(n)-core.before(n-n%1000))/size)+1;
    const series=path({seri:p.photo.series,...(part>1?{halaman:part}:{})},i);
@@ -9772,10 +9870,11 @@ function manikMarkup(value){
 async function manikResponse(request,env,url){
  if(!['GET','HEAD'].includes(request.method))return new Response(null,{status:405,headers:{Allow:'GET, HEAD'}});
  const reads=new Map();
- const core=manikCore(name=>{
+ const get=name=>{
   if(!reads.has(name))reads.set(name,verifiedResource(env,url.origin,name));
   return reads.get(name);
- });
+ };
+ const core=manikCore(get),rl=ruangLab(get);
  try{
   const map=/^\/sitemap-manik-(\d{2})\.(xml|txt)$/.exec(url.pathname);
   const headers={'X-Content-Type-Options':'nosniff','Cache-Control':'public, max-age=300','Referrer-Policy':'no-referrer'};
@@ -9800,7 +9899,7 @@ async function manikResponse(request,env,url){
   }
   const sku=url.searchParams.get('produk');
   if(/^MN\d{6}$/.test(sku)&&+sku.slice(2)>0&&+sku.slice(2)<=100000&&!core.listed(+sku.slice(2)-1))return compactError(410);
-  const result=await manikView(core).render(url);
+  const result=await manikView(core,rl).render(url);
   if(!result)return compactError(404);
   const origin=new URL('/laboratorium.html',url);
   let asset=await env.ASSETS.fetch(new Request(origin,{redirect:'manual'}));
@@ -9811,7 +9910,7 @@ async function manikResponse(request,env,url){
    asset=await env.ASSETS.fetch(new Request(target,{redirect:'manual'}));
   }
   if(asset.status!==200||asset.redirected||!asset.body)return compactError(503);
-  const reader=asset.body.getReader(),bytes=new Uint8Array(1850841);let at=0,done=false;
+  const reader=asset.body.getReader(),bytes=new Uint8Array(1850862);let at=0,done=false;
   try{
    for(let k=0;k<=bytes.length;k++){
     const chunk=await reader.read();
@@ -9820,7 +9919,7 @@ async function manikResponse(request,env,url){
     bytes.set(chunk.value,at);at+=chunk.value.length;
    }
   }finally{if(!done)await reader.cancel().catch(()=>{});reader.releaseLock()}
-  if(!done||btoa(String.fromCharCode(...new Uint8Array(await crypto.subtle.digest('SHA-512',bytes))))!=='E9dx46vMWox81yi+DDcKiMc8+FEaBuF20dEwclstnwkqOAk0SJQX/mUrsmA/Ok21sUVGUX831Fm2jCZtAyaL8w==')return compactError(503);
+  if(!done||btoa(String.fromCharCode(...new Uint8Array(await crypto.subtle.digest('SHA-512',bytes))))!=='zkhbWJ3eWJcuqJXdTfjg5vgT5lE87YhOErusb34Mq9t8MmxZvkQJewUR2Kq7b/IoaBmK2sKYmWG9mkJJEG4koA==')return compactError(503);
   const source=new TextDecoder('utf-8',{fatal:true}).decode(bytes);
   const csp=source.match(/http-equiv="Content-Security-Policy" content="([^"]+)"/i)?.[1];
   const a=source.indexOf('<section class="section lab-intro"'),b=source.indexOf('<section class="section paper lab-order"');
@@ -9842,14 +9941,16 @@ async function manikResponse(request,env,url){
    fields.portal=portal?'href="'+escapeMarkup(portal)+'"':'role="link" aria-disabled="true" tabindex="0"';
    fields.brand=m.confirmedBrand?'<span itemprop="keywords">'+escapeMarkup(m.brand)+'</span>':escapeMarkup(m.brand);
    const n=Number(record.key.slice(2))-1;
-   if(core.code(n)!==record.key||core.image(n).src!==record.image)return compactError(503);
+   if(local.related){
+    if(!rl.listed(n)||rl.code(n)!==record.key||rl.photo(n).src!==record.image)return compactError(503);
+   }else if(core.code(n)!==record.key||core.image(n).src!==record.image)return compactError(503);
    fields.picture='src="'+escapeMarkup(record.image)+'" fetchpriority="high" referrerpolicy="no-referrer"';
    fields.pictureNote=notice.map(manikMarkup).join('');
    fields.rows=m.facts.map(([k,v],pos)=>{
     const value=pos===1?compactLink(v,category):v===local.facts[1][1]?compactLink(v,series):escapeMarkup(v);
     return '<tr><th scope="row">'+escapeMarkup(k)+'</th><td'+(k==='SKU'?' itemprop="identifier"':'')+'>'+value+'</td></tr>';
    }).join('');
-   fields.description=m.description.map(s=>'<p>'+escapeMarkup(s)+'</p>').join('')+guideMarkup({lang:result.lang,lab:true,title:m.title,original:record.name,category:m.category,id:record.key,sku:record.sku,brand:record.brand,unit:local.unit,visual:record.visual});
+   fields.description=m.description.map(s=>local.headings?.includes(s)?'<h3>'+escapeMarkup(s)+'</h3>':'<p>'+escapeMarkup(s)+'</p>').join('')+(local.related?'':guideMarkup({lang:result.lang,lab:true,title:m.title,original:record.name,category:m.category,id:record.key,sku:record.sku,brand:record.brand,unit:local.unit,visual:record.visual}));
    const article=template.replace(/~d\.([A-Za-z]+)~/g,(_,name)=>fields[name]??'');
    html=start.replace('<html ','<html data-native-detail-active ').replace('<body ','<body class="ptd-market-open lab-detail-open" ')+article+source.slice(b);
   }else{
@@ -10187,7 +10288,7 @@ export default {
            (cataloguePage && /^katalog-[a-z]+lab(?:-2)?$/.test(cataloguePage))) &&
           code && isWithdrawnLab(code.trim())) return compactError(410);
     }
-    if(/^\/sitemap-manik-\d{2}\.(?:xml|txt)$/.test(url.pathname)||publicPage==='laboratorium'&&(/^MN/.test(url.searchParams.get('produk')||'')||url.searchParams.has('seri')||url.searchParams.has('kategori')))return manikResponse(request,env,url);
+    if(/^\/sitemap-manik-\d{2}\.(?:xml|txt)$/.test(url.pathname)||publicPage==='laboratorium'&&(/^(?:MN|RL)/.test(url.searchParams.get('produk')||'')||url.searchParams.has('seri')||url.searchParams.has('kategori')))return manikResponse(request,env,url);
     const native = nativeDispatch(request,env,url);
     if(native)return native;
     const workbookResponse = compactDispatch(request,env,url);

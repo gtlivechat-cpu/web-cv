@@ -60,7 +60,7 @@ const DiracBrowse=(()=>{
    if(!direction&&sort!=='name')for(let k=n-1;k>0;k--){const q=Math.floor(Math.random()*(k+1)),x=out[q];out[q]=out[k];out[k]=x}
    return {length:n,slice:(a,b)=>Array.from(out.subarray(a,b),decode)};
   };
-  return {select,keys,order};
+  return lab&&mn?.browse?mn.browse({select,keys,order,from,alphabetical}):{select,keys,order};
  }
  return kind=>opening??=open(kind);
 })();
@@ -3485,7 +3485,7 @@ async function searchCatalogue(e,t,i){const r=()=>active&&e===version;tentative=
 function runSearch(token,query){
 const raw=search.value,lang=language();
 const valid=()=>active&&!handed&&token===version&&raw===search.value&&lang===language();
-const only=mn&&/^mn(?:0[0-9]{5}|100000)$/i.test(raw.trim());
+const only=mn&&/^(?:mn(?:0[0-9]{5}|100000)|rl[0-9]{6})$/i.test(raw.trim());
 const added=mn&&mn.find(raw,lang,valid).then(v=>{
  if(!valid()||!v.length&&!only)return;
  mN=v;paint();
@@ -3578,7 +3578,7 @@ async function cataloguePage(e,t,r,a,i){if(!browseOrder){let{entries:t}=await fa
  const token=++version,ok=()=>valid()&&token===version&&filtered;
  const source=mn?mn.find(raw,language(),ok).then(items=>({items}),error=>({error})):null;
  hits=null;offset=0;
- if(!mn||!/^mn(?:0[0-9]{5}|100000)$/i.test(raw))await show(token,titleText(raw));
+ if(!mn||!/^(?:mn(?:0[0-9]{5}|100000)|rl[0-9]{6})$/i.test(raw))await show(token,titleText(raw));
  const result=await source;if(result?.error)throw result.error;const other=result?.items;
  if(!ok())return [];
  const base=hits||[];
