@@ -306,6 +306,7 @@ layout: null
   <sitemap><loc>{{o}}/sitemap-ruang-01.txt</loc></sitemap>
   <sitemap><loc>{{o}}/sitemap-ruang-02.txt</loc></sitemap>
   <sitemap><loc>{{o}}/sitemap-ruang-03.txt</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-ruang-04.txt</loc></sitemap>
 {% capture bundle -%}{%- include sitemap-cache.liquid origin=o -%}{%- endcapture -%}{%- if bundle == 'hit' -%}
   <sitemap><loc>{{o}}/sitemap-tautan-01.txt.gz</loc></sitemap>
   <sitemap><loc>{{o}}/sitemap-tautan-02.txt.gz</loc></sitemap>
