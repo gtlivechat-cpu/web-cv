@@ -1,7 +1,7 @@
 ---
 layout: null
 ---
-{%- assign o = site.github.url -%}{%- if site.url and site.url != empty -%}{%- assign o = site.url | append: site.baseurl -%}{%- endif -%}{%- assign o = o | replace_first: 'http://', 'https://' -%}{%- capture body -%}@/parfum-designer.html?produk=p5618&lang=fr
+{%- assign o = site.github.url -%}{%- if site.url and site.url != empty -%}{%- assign o = site.url | append: site.baseurl -%}{%- endif -%}{%- assign o = o | replace_first: 'http://', 'https://' -%}{% capture bundle -%}{%- include sitemap-cache.liquid origin=o -%}{%- endcapture -%}{%- if bundle == 'hit' -%}{{o}}/parfum-designer.html?produk=p5618&lang=fr{%- else -%}{%- capture body -%}@/parfum-designer.html?produk=p5618&lang=fr
 @/parfum-designer.html?produk=p5619&lang=fr
 @/parfum-designer.html?produk=p5620&lang=fr
 @/parfum-designer.html?produk=p5621&lang=fr
@@ -38767,4 +38767,4 @@ layout: null
 @/katalog-pijarlab.html?produk=pijarlab56&lang=es
 @/katalog-pijarlab.html?produk=pijarlab57
 @/katalog-pijarlab.html?produk=pijarlab57&lang=en
-@/katalog-pijarlab.html?produk=pijarlab57&lang=ms{%- endcapture -%}{{ body | replace: '@', o }}
+@/katalog-pijarlab.html?produk=pijarlab57&lang=ms{%- endcapture -%}{{ body | replace: '@', o }}{% endif %}

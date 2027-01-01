@@ -1,7 +1,7 @@
 ---
 layout: null
 ---
-{%- assign o = site.github.url -%}{%- if site.url and site.url != empty -%}{%- assign o = site.url | append: site.baseurl -%}{%- endif -%}{%- assign o = o | replace_first: 'http://', 'https://' -%}{%- capture body -%}@/laboratorium.html?produk=27598
+{%- assign o = site.github.url -%}{%- if site.url and site.url != empty -%}{%- assign o = site.url | append: site.baseurl -%}{%- endif -%}{%- assign o = o | replace_first: 'http://', 'https://' -%}{% capture bundle -%}{%- include sitemap-cache.liquid origin=o -%}{%- endcapture -%}{%- if bundle == 'hit' -%}{{o}}/laboratorium.html?produk=27598{%- else -%}{%- capture body -%}@/laboratorium.html?produk=27598
 @/laboratorium.html?produk=27599
 @/laboratorium.html?produk=27600
 @/laboratorium.html?produk=27601
@@ -48000,4 +48000,4 @@ layout: null
 @/laboratorium.html?produk=61187
 @/laboratorium.html?produk=61188
 @/laboratorium.html?produk=61189
-@/laboratorium.html?produk=61190{%- endcapture -%}{{ body | replace: '@', o }}
+@/laboratorium.html?produk=61190{%- endcapture -%}{{ body | replace: '@', o }}{% endif %}

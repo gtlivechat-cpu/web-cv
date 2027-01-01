@@ -1,7 +1,7 @@
 ---
 layout: null
 ---
-{%- assign o = site.github.url -%}{%- if site.url and site.url != empty -%}{%- assign o = site.url | append: site.baseurl -%}{%- endif -%}{%- assign o = o | replace_first: 'http://', 'https://' -%}{%- capture body -%}@/laboratorium.html?produk=11657&lang=ms
+{%- assign o = site.github.url -%}{%- if site.url and site.url != empty -%}{%- assign o = site.url | append: site.baseurl -%}{%- endif -%}{%- assign o = o | replace_first: 'http://', 'https://' -%}{% capture bundle -%}{%- include sitemap-cache.liquid origin=o -%}{%- endcapture -%}{%- if bundle == 'hit' -%}{{o}}/laboratorium.html?produk=11657&lang=ms{%- else -%}{%- capture body -%}@/laboratorium.html?produk=11657&lang=ms
 @/laboratorium.html?produk=11658&lang=ms
 @/laboratorium.html?produk=11660&lang=ms
 @/laboratorium.html?produk=11661&lang=ms
@@ -39431,4 +39431,4 @@ layout: null
 @/berita-detail.html?id=wawasan-quran-sunnah-20261025-0577&lang=ms
 @/berita-detail.html?id=wawasan-quran-sunnah-20261025-0578&lang=ms
 @/berita-detail.html?id=wawasan-quran-sunnah-20261025-0579&lang=ms
-@/berita-detail.html?id=wawasan-quran-sunnah-20261025-0580&lang=ms{%- endcapture -%}{{ body | replace: '@', o }}
+@/berita-detail.html?id=wawasan-quran-sunnah-20261025-0580&lang=ms{%- endcapture -%}{{ body | replace: '@', o }}{% endif %}

@@ -1,0 +1,3 @@
+{%- assign pages_owner = site.github.owner_name | downcase -%}
+{%- assign pages_root = pages_owner | append: '.' | append: site.github.pages_hostname | append: '/' | append: site.github.repository_name | prepend: 'https://' -%}
+{%- if site.github.repository_nwo == 'gtlivechat-cpu/web-cv' and site.github.pages_hostname and include.origin == pages_root -%}hit{%- endif -%}

@@ -303,4 +303,23 @@ layout: null
   <sitemap><loc>{{o}}/sitemap-edisi-4-ms.txt</loc></sitemap>
   <sitemap><loc>{{o}}/sitemap-edisi-4-fr.txt</loc></sitemap>
   <sitemap><loc>{{o}}/sitemap-edisi-4-es.txt</loc></sitemap>
-</sitemapindex>
+{% capture bundle -%}{%- include sitemap-cache.liquid origin=o -%}{%- endcapture -%}{%- if bundle == 'hit' -%}
+  <sitemap><loc>{{o}}/sitemap-tautan-01.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-tautan-02.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-tautan-03.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-tautan-04.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-tautan-05.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-tautan-06.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-tautan-07.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-tautan-08.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-tautan-09.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-tautan-10.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-tautan-11.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-tautan-12.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-tautan-13.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-tautan-14.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-tautan-15.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-tautan-16.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-tautan-17.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-tautan-18.txt.gz</loc></sitemap>
+{% endif %}</sitemapindex>

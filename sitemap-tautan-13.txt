@@ -1,7 +1,7 @@
 ---
 layout: null
 ---
-{%- assign o = site.github.url -%}{%- if site.url and site.url != empty -%}{%- assign o = site.url | append: site.baseurl -%}{%- endif -%}{%- assign o = o | replace_first: 'http://', 'https://' -%}{%- capture body -%}@/laboratorium.html?produk=119796&lang=en
+{%- assign o = site.github.url -%}{%- if site.url and site.url != empty -%}{%- assign o = site.url | append: site.baseurl -%}{%- endif -%}{%- assign o = o | replace_first: 'http://', 'https://' -%}{% capture bundle -%}{%- include sitemap-cache.liquid origin=o -%}{%- endcapture -%}{%- if bundle == 'hit' -%}{{o}}/laboratorium.html?produk=119796&lang=en{%- else -%}{%- capture body -%}@/laboratorium.html?produk=119796&lang=en
 @/laboratorium.html?produk=119797&lang=en
 @/laboratorium.html?produk=119798&lang=en
 @/laboratorium.html?produk=119799&lang=en
@@ -44111,4 +44111,4 @@ layout: null
 @/parfum-designer.html?produk=p5614&lang=fr
 @/parfum-designer.html?produk=p5615&lang=fr
 @/parfum-designer.html?produk=p5616&lang=fr
-@/parfum-designer.html?produk=p5617&lang=fr{%- endcapture -%}{{ body | replace: '@', o }}
+@/parfum-designer.html?produk=p5617&lang=fr{%- endcapture -%}{{ body | replace: '@', o }}{% endif %}
