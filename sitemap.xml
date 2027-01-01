@@ -328,4 +328,29 @@ layout: null
   <sitemap><loc>{{o}}/sitemap-tautan-16.txt.gz</loc></sitemap>
   <sitemap><loc>{{o}}/sitemap-tautan-17.txt.gz</loc></sitemap>
   <sitemap><loc>{{o}}/sitemap-tautan-18.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-1-en.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-1-es.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-1-fr.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-1-id.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-1-ms.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-2-en.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-2-es.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-2-fr.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-2-id.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-2-ms.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-3-en.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-3-es.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-3-fr.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-3-id.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-3-ms.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-4-en.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-4-es.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-4-fr.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-4-id.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-edisi-4-ms.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-en.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-es.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-fr.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-id.txt.gz</loc></sitemap>
+  <sitemap><loc>{{o}}/sitemap-wawasan-ms.txt.gz</loc></sitemap>
 {% endif %}</sitemapindex>

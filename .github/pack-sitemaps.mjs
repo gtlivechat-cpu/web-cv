@@ -9,7 +9,7 @@ const output = '_published';
 const index = 'sitemap.xml';
 const read = name => readFileSync(join(root, name));
 const textMap = /^sitemap-[a-z0-9-]+\.txt$/;
-const cachedMap = /^sitemap-tautan-(?:0[1-9]|1[0-8])\.txt\.gz$/;
+const cachedMap = /^sitemap-(?:tautan-(?:0[1-9]|1[0-8])|(?:edisi-[1-4]|wawasan)-(?:id|en|ms|fr|es))\.txt\.gz$/;
 const base = read('robots.txt').toString().match(/^Sitemap: (https:\/\/[^\s?#]+\/)sitemap\.xml$/m)?.[1];
 assert.ok(base && new URL(base).href === base && !new URL(base).username);
 assert.ok(!existsSync(output) && !lstatSync(root).isSymbolicLink());

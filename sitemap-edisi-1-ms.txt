@@ -1,7 +1,7 @@
 ---
 layout: null
 ---
-{%- assign o = site.github.url -%}{%- if site.url and site.url != empty -%}{%- assign o = site.url | append: site.baseurl -%}{%- endif -%}{%- assign o = o | replace_first: 'http://', 'https://' -%}{%- capture a -%}{%- include_relative wawasan/tujuan.json -%}{%- endcapture -%}
+{%- assign o = site.github.url -%}{%- if site.url and site.url != empty -%}{%- assign o = site.url | append: site.baseurl -%}{%- endif -%}{%- assign o = o | replace_first: 'http://', 'https://' -%}{% capture bundle -%}{%- include sitemap-cache.liquid origin=o -%}{%- endcapture -%}{%- if bundle == 'hit' -%}{{o}}/berita-detail.html?id=w-jam-jakarta-singapore-50001&lang=ms{%- else -%}{%- capture a -%}{%- include_relative wawasan/tujuan.json -%}{%- endcapture -%}
 {%- assign ids = a | remove: '[' | remove: ']' | remove: '"' | split: ',' -%}
 {%- capture gap %}&lang=ms
 {{o}}/berita-detail.html?id={%- endcapture -%}
@@ -55,4 +55,4 @@ layout: null
 {{o}}/pengetahuan.html?edisi=73001&lang=ms
 {{o}}/pengetahuan.html?edisi=73501&lang=ms
 {{o}}/pengetahuan.html?edisi=74001&lang=ms
-{{o}}/pengetahuan.html?edisi=74501&lang=ms
+{{o}}/pengetahuan.html?edisi=74501&lang=ms{% endif %}
